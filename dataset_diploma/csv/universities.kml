@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Untitled layer</name>
+    <Style id="icon-1899-0288D1-nodesc-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-nodesc-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Astana IT University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4181709,51.0906792,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Nazarbayev University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3981646,51.0905303,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>L.N. Gumilyov Eurasian National University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4674494,51.1581447,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Astana International University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4225903,51.1447086,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>“Shabyt” Kazakh National University of the Arts</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4725769,51.1228525,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Astana Medical University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4164224,51.1816299,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Maqsut Narikbayev University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3794981,51.1483288,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kazakh State Agrotechnical University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4090382,51.1871859,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Esil University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4577335,51.1599662,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Turan Astana University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4309273,51.18176,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kazakh University of Technologies and Business</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3688689,51.1446989,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name><![CDATA[Akademiya Fizicheskoy Kul'tury I Massovogo Sporta]]></name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.428025,51.0988638,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Yeagi</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4792436,51.1555173,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kazakh National Academy of Choreography</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4194375,51.0987797,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Turan Astana University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4309273,51.18176,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>National Defense University</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3918182,51.0780214,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Kazakhstanskiy Filial Mgu Im. M.v. Lomonosova</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4690893,51.1558097,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Cardiff University Kazakhstan</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3987933,51.1270285,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coventry University Kazakhstan</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3848891,51.1477662,0
+        </coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

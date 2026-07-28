@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Untitled layer</name>
+    <Style id="icon-1899-0288D1-nodesc-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-nodesc-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Placemark>
+      <name>Astana Central Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4191929,51.1568518,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Zhetisu Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4390664,51.1357877,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lovers Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4095198,51.1315783,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Presidential Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4596866,51.1249682,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Zheruyyq Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4892833,51.1451107,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Linear Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4265951,51.1185605,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Bauyrzhan Momyshuly Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.457168,51.1323314,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Botanical Garden</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.416151,51.1064555,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Park Atatyurk</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4320814,51.1518941,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>President park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4399096,51.1127669,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Peace and Reconciliation Park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4632894,51.1069348,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sfera park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4461846,51.102156,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Expo 2017 park</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4128179,51.0894489,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Коктал</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.3516941,51.1769536,0
+        </coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>MEREKE PARK</name>
+      <styleUrl>#icon-1899-0288D1-nodesc</styleUrl>
+      <Point>
+        <coordinates>
+          71.4017263,51.1158383,0
+        </coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
